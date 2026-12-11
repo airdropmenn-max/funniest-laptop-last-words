@@ -3,10 +3,7 @@
 import os
 from pathlib import Path
 
-LINE = (
-    "Fan screaming, screen flickering, 1% left, but I still have "
-    "power to judge your 47 open tabs."
-)
+LINE = "1% battery, flickering screen: my last update will be installing darkness, do not restart."
 
 
 def output_dir() -> Path:
@@ -16,7 +13,7 @@ def output_dir() -> Path:
 
 def main() -> None:
     # The input directory is accepted for harness compatibility; the
-    # one-liner is fixed, so nothing needs to be read from it.
+    # jury-promoted one-liner is fixed, so nothing is read from it.
     _input_dir = os.environ.get("MAKEFUN_INPUT_DIR", "/input")
     if not 1 <= len(LINE) <= 120 or not LINE.strip():
         raise ValueError("entry line must be 1-120 non-blank characters")
